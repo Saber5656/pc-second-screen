@@ -1,0 +1,19 @@
+{
+  "reviewedDate": "2026-09-12",
+  "repositoriesOrDocs": [
+    {
+      "name": "Moonlight-WiiU",
+      "url": "https://github.com/GaryOderNichts/moonlight-wiiu",
+      "commit": null,
+      "vendored": false,
+      "buildVerified": false
+    },
+    {
+      "name": "Sunshine",
+      "url": "https://github.com/LizardByte/Sunshine",
+      "commit": null,
+      "vendored": false,
+      "buildVerified": false
+    }
+  ]
+}
