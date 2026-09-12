@@ -1,0 +1,10 @@
+{
+  "archive": "02-pc-second-screen.zip",
+  "archive_sha256": "4ba1d1b5a36dcc67604a61177c95c2c30c634c2086bf50c59efacf44c70c4d00",
+  "original_root": "02-pc-second-screen",
+  "directory": "pc-second-screen",
+  "import_date": "2026-09-12",
+  "original_import_commit": "63eaadbafe6918b2a73bc792e5739b415b9a91cb",
+  "original_file_count": 30,
+  "original_file_bytes_verified": true
+}
