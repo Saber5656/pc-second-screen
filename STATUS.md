@@ -38,3 +38,12 @@ Codexは出荷時ログを残したまま、ローカルの実行結果を`LOCAL
 ## ローカル確認の追記（2026-09-12）
 
 番号を外した独立リポジトリへ取り込み、既存のローカルテストを実行して合格。出荷時記録は維持した。詳細は[LOCAL_RESULTS.md](LOCAL_RESULTS.md)と[機械可読な結果](verification/local-summary.json)。ブラウザE2E・実機はNOT_RUN。
+
+## ローカル確認の追記（2026-09-13）
+
+操作/切断/複数画面についてコードレビューと切断シミュレーション（生ソケット強制切断）を実施したが、実機を待たず直せる重大な不具合は検出しなかった。既存挙動（複数画面の状態共有、切断時のサーバー継続、client/seqの重複拒否）をAPI統合テスト3件で新たに裏付け、`node --test`は15件中15件PASS（既存12件＋追加3件）。詳細は[LOCAL_RESULTS.md](LOCAL_RESULTS.md)。実GamePad/Moonlight-WiiU配信経路・フォーカス衝突の実機確認は引き続きNOT_RUN。
+
+
+## 今回の最終到達点（2026-09-13）
+
+Node 15件PASS。PCの内蔵ブラウザーで主要操作を確認済み。Wii U/GamePad/XD-Y4800を使った実機動作はNOT_RUN。詳細と最終ログはLOCAL_RESULTS.md。

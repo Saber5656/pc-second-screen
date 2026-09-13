@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "separate game and companion tabs",
+    "game damage reduces companion HP100 to75",
+    "companion heal restores HP100 and consumes one potion",
+    "shield ON prevents further test damage"
+  ],
+  "hardware": "NOT_RUN",
+  "date": "2026-09-13",
+  "method": "Codex in-app browser, CUA accessibility actions on live localhost server",
+  "pointer": "Mac mouse; not physical device touch",
+  "result": "PASS for listed operations only"
+}
